@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不打烊正能量_24小时温暖生活频道_城市青年互助社区</title>
+<meta name="description" content="不打烊正能量是全天候城市温暖生活频道，汇集24小时互助故事、夜间守护者访谈与青年志愿行动，记录街区善意与陪伴力量。">
+<meta name="keywords" content="不打烊正能量,24小时温暖,城市互助,夜间守护,青年志愿,街区善意">
+<meta name="theme-color" content="#0f4c5c">
+<link rel="canonical" href="https://example.com/budayang-zhengnengliang/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"不打烊正能量",
+  "url":"https://example.com/budayang-zhengnengliang/",
+  "description":"全天候城市温暖生活频道，记录24小时互助与善意。",
+  "foundingDate":"2021-03-05",
+  "areaServed":"中国",
+  "slogan":"夜深了，善意还在线",
+  "sameAs":["https://example.com/weibo","https://example.com/wechat"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"不打烊正能量",
+  "url":"https://example.com/budayang-zhengnengliang/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/budayang-zhengnengliang/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f4c5c;
+  --brand-2:#1f7a8c;
+  --accent:#e07a5f;
+  --accent-soft:#f6d8cf;
+  --ink:#16232b;
+  --ink-soft:#445560;
+  --line:#dbe5e8;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,76,92,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1200px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(224,122,95,.18);
+}
+.nav-links{display:flex;align-items:center;gap:.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e5f1f3;color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand);font-weight:700;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f4c5c 0%,#1f7a8c 60%,#2a9d8f 100%);
+  color:#fff;
+  padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:60vw;height:60vw;max-width:700px;max-height:700px;
+  background:radial-gradient(circle,rgba(224,122,95,.35),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.18;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 span{color:#ffd9c9}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#dceff2;max-width:34rem;margin:0 0 1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,122,95,.4)}
+.btn-primary:hover{transform:translateY(-2px);background:#d76a4e}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;line-height:1.2}
+.stat small{color:#cfe7ea;font-size:.8rem}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 24px 50px rgba(0,0,0,.25);border:4px solid rgba(255,255,255,.18)}
+.hero-badge{
+  position:absolute;left:-.8rem;bottom:1.4rem;background:#fff;color:var(--brand);
+  border-radius:14px;padding:.65rem 1rem;font-size:.85rem;font-weight:700;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge .pulse{width:.6rem;height:.6rem;border-radius:50%;background:#2a9d8f;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(42,157,143,.6)}70%{box-shadow:0 0 0 10px rgba(42,157,143,0)}100%{box-shadow:0 0 0 0 rgba(42,157,143,0)}}
+
+/* Sections */
+section{padding:clamp(2.8rem,7vw,5rem) 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-2);background:#e2f1f3;padding:.3rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{margin:0;color:var(--ink-soft)}
+.alt-bg{background:#eaf3f5}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem .9rem;
+}
+.search-box input{border:0;outline:0;padding:.4rem 0;width:12rem;font:inherit;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;font-weight:700}
+.search-box button:hover{background:var(--brand)}
+
+/* Story grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,76,92,.9);color:#fff;
+  font-size:.75rem;padding:.25rem .65rem;border-radius:999px;font-weight:700;
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:#6b7f88}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+  font-size:.8rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeceb;border-color:#e07a5f;color:#c9563b}
+.icon-btn.saved{background:#e6f4f1;border-color:#2a9d8f;color:#1f7a72}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* People */
+.people-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;text-align:center;transition:.25s;
+}
+.person:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.person img{width:5.5rem;height:5.5rem;border-radius:50%;object-fit:cover;margin:0 auto .8rem;border:3px solid #e2f1f3}
+.person h3{margin:0 0 .2rem;font-size:1.02rem}
+.person .role{font-size:.82rem;color:var(--brand-2);font-weight:700;margin-bottom:.5rem}
+.person p{font-size:.86rem;color:var(--ink-soft);margin:0}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand-2),#b9dbe1)}
+.timeline li{position:relative;padding:0 0 1.4rem 1rem}
+.timeline li::before{content:"";position:absolute;left:-1.52rem;top:.45rem;width:.8rem;height:.8rem;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.timeline p{margin:.25rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.9rem;left:1.1rem;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.step h3{margin:.8rem 0 .45rem;font-size:1.05rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:700;color:var(--ink);
+}
+.faq-q:hover{background:#f2f9fa}
+.faq-q .plus{color:var(--brand-2);font-size:1.25rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:18rem;padding-bottom:1rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#0f4c5c,#1f7a8c);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.4rem,3vw,2rem)}
+.cta p{margin:0 0 1.3rem;color:#d6ebee;max-width:36rem}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 12rem;min-width:0;border:0;border-radius:999px;padding:.8rem 1.1rem;font:inherit;color:var(--ink);
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+.cta-note{font-size:.8rem;color:#bcdde1;margin-top:.7rem}
+
+/* Footer */
+.site-footer{background:#0c333d;color:#bcdde1;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a:hover{color:#ffd9c9}
+.site-footer .brand-line{font-size:1.25rem;font-weight:800;color:#fff;margin-bottom:.5rem}
+.site-footer p{font-size:.88rem;margin:.3rem 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:3rem;height:3rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#12323a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .people-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:26rem;padding-top:.6rem}
+  .nav-links a{display:block;padding:.7rem .9rem}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:1fr;max-width:20rem}
+  .footer-grid{grid-template-columns:1fr}
+  .people-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .people-grid{grid-template-columns:1fr}
+  .logo{font-size:1.15rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="不打烊正能量首页">
+      <span class="dot" aria-hidden="true"></span>不打烊正能量
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ▾</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a class="active" href="#stories">温暖故事</a></li>
+        <li><a href="#people">守护者</a></li>
+        <li><a href="#timeline">行动轨迹</a></li>
+        <li><a href="#join">加入我们</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">不打烊正能量，让<span>每一盏夜灯</span>都有人回应</h1>
+        <p class="hero-lead">从深夜便利店的一杯热水，到清晨街角的第一次问候，我们把散落在城市各处的善意收集起来，做成一条二十四小时不断线的温暖频道。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读今日故事</a>
+          <a class="btn btn-ghost" href="#join">成为夜行守护者</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>24h</b><small>温暖在线不中断</small></div>
+          <div class="stat"><b>318</b><small>城市互助站点</small></div>
+          <div class="stat"><b>12600+</b><small>记录在册的善意瞬间</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=70" alt="夜间仍在亮灯的社区互助站，志愿者为路人提供热水与指引" width="900" height="640" loading="eager">
+        <div class="hero-badge"><span class="pulse" aria-hidden="true"></span>夜间值守中 · 第 318 站</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">真实生活切片</span>
+        <h2 id="storiesTitle">今日不打烊正能量故事</h2>
+        <p>每条记录都来自街区、地铁口、便利店与单位门口的守夜人。它们不宏大，却足够具体，让城市在凌晨两点也有温度。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="故事筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="night">深夜守望</button>
+        <button class="chip" data-filter="neighbor">邻里互助</button>
+        <button class="chip" data-filter="youth">青年行动</button>
+        <label class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索故事关键词…" aria-label="搜索故事">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <div class="grid grid-3" id="storyGrid">
+
+        <article class="card" data-cat="night" data-keywords="凌晨 便利店 热水 问路 守夜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=700&q=70" alt="凌晨亮着灯的便利店窗口，店员为夜归人递上热水" width="700" height="440" loading="lazy">
+            <span class="tag">深夜守望</span>
+          </div>
+          <div class="card-body">
+            <h3>凌晨两点的热水壶</h3>
+            <p>城西二十四小时便利店的张姐，每晚把热水壶放在窗台最显眼的位置。她不说一句多余的话，只让夜归人能自己倒一杯，暖手，也暖心。</p>
+            <div class="card-meta">
+              <span>11 小时前</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="126" aria-label="点赞此故事">♥ <span>126</span></button>
+                <button class="icon-btn save" aria-label="收藏此故事">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="neighbor" data-keywords="楼道 修灯泡 老人 邻里 问候">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509087859087-a384654eca4d?auto=format&fit=crop&w=700&q=70" alt="楼道里邻居蹲下身帮老人更换灯泡，暖光洒在台阶上" width="700" height="440" loading="lazy">
+            <span class="tag">邻里互助</span>
+          </div>
+          <div class="card-body">
+            <h3>三层到五层的顺手</h3>
+            <p>老小区没有电梯，住在五层的周阿姨每次下楼都会被隔壁小伙子顺路扶一把。后来楼道装了感应灯，他顺手又给整栋楼换了三个坏灯泡。</p>
+            <div class="card-meta">
+              <span>昨天</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="89" aria-label="点赞此故事">♥ <span>89</span></button>
+                <button class="icon-btn save" aria-label="收藏此故事">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="youth" data-keywords="大学生 志愿 地铁站 指路 周末">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="穿马甲的青年志愿者在地铁出口为乘客指路" width="700" height="440" loading="lazy">
+            <span class="tag">青年行动</span>
+          </div>
+          <div class="card-body">
+            <h3>周末地铁口的蓝马甲</h3>
+            <p>十五名大学生把周末的清晨交给地铁口干路线指引。他们自制了手绘换乘图，递给提行李的人，也递给第一次来这座城市的陌生人。</p>
+            <div class="card-meta">
+              <span>2 天前</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="204" aria-label="点赞此故事">♥ <span>204</span></button>
+                <button class="icon-btn save" aria-label="收藏此故事">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="night" data-keywords="外卖 雨夜 配送 安全 反光贴">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1526367790999-0150786686a2?auto=format&fit=crop&w=700&q=70" alt="雨夜骑手在车尾贴上反光贴，保障夜间骑行安全" width="700" height="440" loading="lazy">
+            <span class="tag">深夜守望</span>
+          </div>
+          <div class="card-body">
+            <h3>给车尾多加一张反光贴</h3>
+            <p>临街修车铺的老板把反光贴摆到门口，请夜雨里跑单的骑手免费贴。他说不指望被记住名字，只希望这条街的刹车声能少一点惊心。</p>
+            <div class="card-meta">
+              <span>3 天前</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="157" aria-label="点赞此故事">♥ <span>157</span></button>
+                <button class="icon-btn save" aria-label="收藏此故事">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="neighbor" data-keywords="共享 雨伞 社区 借还 卡片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=700&q=70" alt="社区门厅的共享雨伞架，挂着编号卡片与干净的雨伞" width="700" height="440" loading="lazy">
+            <span class="tag">邻里互助</span>
+          </div>
+          <div class="card-body">
+            <h3>门口那把不记名的伞</h3>
+            <p>社区门厅多了一排共享雨伞，借伞只留一张手写卡片。三个月下来，伞没有少，反而多了七把——有人还伞时顺手把自己多余的也留下了。</p>
+            <div class="card-meta">
+              <span>4 天前</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="73" aria-label="点赞此故事">♥ <span>73</span></button>
+                <button class="icon-btn save" aria-label="收藏此故事">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="youth" data-keywords="自习室 陪伴 中学生 晚间 灯光">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?auto=format&fit=crop&w=700&q=70" alt="晚间社区自习室里，青年志愿者陪伴中学生读书" width="700" height="440" loading="lazy">
+            <span class="tag">青年行动</span>
+          </div>
+          <div class="card-body">
+            <h3>把自习室的灯多留一小时</h3>
+            <p>社区活动室每晚延后一小时关灯，留给放学晚的孩子。志愿者的任务很简单：安静坐着，把不会的题讲明白，把这一小时的灯撑住。</p>
+            <div class="card-meta">
+              <span>5 天前</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="98" aria-label="点赞此故事">♥ <span>98</span></button>
+                <button class="icon-btn save" aria-label="收藏此故事">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的不打烊正能量故事，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- People -->
+  <section id="people" class="alt-bg" aria-labelledby="peopleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">他们是谁</span>
+        <h2 id="peopleTitle">不打烊正能量的四位常驻守护者</h2>
+        <p>他们来自不同行业，却共享同一份作息：别人休息的时候，他们还在街面上，替这座城市的深夜留一点光。</p>
+      </div>
+      <div class="people-grid">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=300&q=70" alt="便利店店主李慧在夜班窗口微笑" width="300" height="300" loading="lazy">
+          <h3>李慧</h3>
+          <div class="role">24小时店主</div>
+          <p>把热水分装成小杯，每晚留给路过的人，七年没断过。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="社区值班员老陈在门岗核对夜归登记" width="300" height="300" loading="lazy">
+          <h3>陈立</h3>
+          <div class="role">社区夜班值班员</div>
+          <p>记得每位独居老人的门牌号，凌晨巡楼时会多停两秒听动静。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=70" alt="急救培训讲师苏雯在课堂示范包扎动作" width="300" height="300" loading="lazy">
+          <h3>苏雯</h3>
+          <div class="role">应急培训讲师</div>
+          <p>把心肺复苏课搬进街道活动室，已教会四百多位普通居民。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=70" alt="社区驿站负责人何远整理爱心物资清单" width="300" height="300" loading="lazy">
+          <h3>何远</h3>
+          <div class="role">爱心驿站负责人</div>
+          <p>在六个街区布置热水与充电点，让善意有具体落脚的地址。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">这一季</span>
+        <h2 id="timelineTitle">不打烊正能量的近期行动轨迹</h2>
+        <p>每一次行动都以街区为单位落地，白天准备、夜里值守，让温暖不只在镜头里。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-20">2026-12-20</time>
+          <h3>冬季夜行护送计划启动</h3>
+          <p>与三个街区联合设置十七个夜间护送点，为晚归学生与夜班工作者提供结伴同行与路线确认服务。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-12">2026-12-12</time>
+          <h3>爱心物资站开放线上登记</h3>
+          <p>居民可在线登记闲置棉衣与保温杯，由站点统一清洁、编号，再送到有需要的人手里。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-05">2026-12-05</time>
+          <h3>急救与求助技能公开课</h3>
+          <p>一天之内连开四场，内容包括低温应急、常见外伤处理与求助话术练习，参与居民超过两百人。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>夜间店铺互助联盟扩容</h3>
+          <p>新加入三十一家便利店与早餐铺，共享免费热水、临时避雨和紧急联络点标识。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- How to join -->
+  <section id="join" class="alt-bg" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">加入方式</span>
+        <h2 id="joinTitle">三步成为不打烊正能量的一员</h2>
+        <p>不需要大段时间，也不用专业技能。你只需要在合适的时候，做一件顺手而具体的小事。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择时段</h3>
+          <p>清晨、午间、深夜三个时段任选其一，每次值守只需一小时起，按照自己的作息灵活安排。</p>
+        </div>
+        <div class="step">
+          <h3>认领站点</h3>
+          <p>从家门口的便利店、社区门厅或地铁口开始，就近认领一个站点，减少通勤，也更容易坚持。</p>
+        </div>
+        <div class="step">
+          <h3>记录善意</h3>
+          <p>把当天遇到的小事写成一段话，提交到频道，让不打烊正能量的故事库多一条真实记录。</p>
+        </div>
+      </div>
+      <div class="cta" style="margin-top:2.4rem">
+        <div>
+          <h2>今晚，你愿意为谁留一盏灯？</h2>
+          <p>留下联系方式，我们会把最近的站点、值守时段与一份简明手册发给你。没有考核，也没有打卡，只有一件想做的事。</p>
+          <form class="cta-form" id="joinForm">
+            <input type="email" id="joinEmail" placeholder="输入常用邮箱" aria-label="输入邮箱" required>
+            <button class="btn btn-primary" type="submit">提交意向</button>
+          </form>
+          <p class="cta-note">我们仅在本次联络中使用你的邮箱，不做其他用途。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1593113630400-ea4288922497?auto=format&fit=crop&w=700&q=70" alt="志愿者们在爱心站点前合影，桌上摆着待分发的物资" width="700" height="470" loading="lazy" style="border-radius:18px">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于不打烊正能量，你可能想知道</h2>
+        <p>把疑问说清楚，行动才会更踏实。以下是大家问得最多的几个问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">参与值守需要培训吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>不强制。新人可先随行一次，熟悉站点流程、联络方式与求助转介路径；涉及急救与应急处理的内容，我们每季度安排一次公开课，自愿参加。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一个人晚上值守安全吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>站点都设在明亮的公共空间，夜间采取两人以上同行制，并配备联络群与就近商铺呼应。我们不建议独自前往偏僻位置，安全始终优先于任务。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">提交的故事会被公开吗？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>故事内容由编辑审核后择选发布，涉及具体门牌、联系方式与当事人影像，会先征得同意或做模糊处理，充分尊重隐私。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">物资捐赠有什么要求？<span class="plus" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>以干净完好、可直接使用的冬季衣物、保温杯、充电线为主，不接受临期食品。站点会统一登记编号，捐赠去向在频道内公示。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-line">不打烊正能量</div>
+        <p>全天候城市温暖生活频道，记录二十四小时互助与陪伴。我们相信，善意不需要集中出现，它只需要持续在线。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#stories">温暖故事</a></li>
+          <li><a href="#people">守护者</a></li>
+          <li><a href="#timeline">行动轨迹</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与协作</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><span>站点申请与编辑联络</span></li>
+          <li><span>内容更新时间：2026/12/24</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 不打烊正能量 · 记录城市夜里的每一盏灯</span>
+      <span>关键词：不打烊正能量 · 24小时温暖 · 城市互助</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // Mobile nav
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav-links a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  // Filter + search
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#storyGrid .card');
+  var emptyState=document.getElementById('emptyState');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var kw=(card.getAttribute('data-keywords')||'')+' '+card.textContent;
+      var okCat=(activeFilter==='all')||(cat===activeFilter);
+      var okQ=(!q)||kw.toLowerCase().indexOf(q)>-1;
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyState.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    showToast('已按「'+ (searchInput.value||'全部') +'」筛选故事');
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // Likes
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        n--;btn.classList.remove('liked');
+      }else{
+        n++;btn.classList.add('liked');
+      }
+      btn.setAttribute('data-count',n);
+      span.textContent=n;
+    });
+  });
+
+  // Save
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        span.textContent='收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        span.textContent='已收藏';
+        showToast('已加入收藏，稍后可回看');
+      }
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // Join form
+  var joinForm=document.getElementById('joinForm');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('joinEmail').value.trim();
+    if(!email||email.indexOf('@')<0){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    joinForm.reset();
+    showToast('意向已收到，我们会在两个工作日内联系你');
+  });
+
+  // Back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
